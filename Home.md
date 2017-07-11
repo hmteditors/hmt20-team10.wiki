@@ -13,4 +13,4 @@ The elevation of the field: in a high place, from which it is possible to leap a
 2. What is the village of the Illieis? `<rs type="ethnic" n="VillageName"></rs>`?
 3. Weren't the goddesses judged on mount Ida?
 4. Who is Demetrius of Skepsis and why mention him?
-5. What is the layout of all these geographic features? [map]()
+5. What is the layout of all these geographic features? [map](http://www.interwing.nl/hmt/map.png)
