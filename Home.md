@@ -6,4 +6,11 @@ Commenting on book 20, line 3. Nothing has yet happened. The two armies are prep
 
 
 ### Translation of Scholion
-The elevation of the field: in a high place, from which it is possible to leap and jump down. This place is in Ilium, 5  stades in perimeter, in between **the Simoeian / the upturning of the** river and the village of the Ilieis where the goddesses are said to have been judged in terms of their beauty. It is called _Kallikolonè_ since it is most distinguished of the places around: This version is from Demetrius of Skepsis (_Σκιπσίῳ_).
+The elevation of the field: in a high place, from which it is possible to leap and jump down. This place is in Ilium (_the region_), 5 stades in perimeter, in between **the Simoeian / the upturning of the** river and the village of the Ilieis where the goddesses are said to have been judged in terms of their beauty. It is called _Kallikolonè_ since it is most distinguished of the places around: This version is from Demetrius of Skepsis (_Σκιπσίῳ_).
+
+### Questions
+1. Simoeian or the upturning (_σιμοῦντος_) of the river (_ποταμοῦ_)?
+2. What is the village of the Illieis? `<rs type="ethnic" n="VillageName"></rs>`?
+3. Weren't the goddesses judged on mount Ida?
+4. Who is Demetrius of Skepsis and why mention him?
+5. What is the layout of all these geographic features? [map]()
